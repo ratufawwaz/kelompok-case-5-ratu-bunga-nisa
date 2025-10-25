@@ -1,0 +1,17 @@
+{
+  "name": "tugas-case-5-kelompok",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "konversi_suhu.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "readline-sync": "^1.4.10"
+  },
+  "description": ""
+}
